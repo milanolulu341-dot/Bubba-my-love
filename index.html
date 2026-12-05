@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Alvan ♡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#f5f7ff;font-family:Georgia,serif;background:radial-gradient(circle at 20% 15%,#1b3765,transparent 30%),radial-gradient(circle at 85% 75%,#182b50,transparent 32%),linear-gradient(145deg,#040b1b,#0b1c3a 60%,#071229)}
+main{max-width:760px;margin:auto;padding:55px 22px;text-align:center}.eyebrow{letter-spacing:5px;font:12px Arial;color:#c3d2f3}h1{font-size:clamp(44px,9vw,72px);font-weight:normal;margin:18px 0 8px;text-shadow:0 0 24px #7998d8}.sub{font-style:italic;color:#d4def4;font-size:18px;margin-bottom:30px}.stars{color:#f5d98b;letter-spacing:10px;margin:20px}
+.buttons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:560px;margin:28px auto}button{cursor:pointer;border:1px solid #8ca6d4;background:linear-gradient(135deg,#142d55,#0b1b37);color:white;border-radius:16px;padding:18px 12px;font:18px Georgia;box-shadow:0 8px 25px #0005}button:hover{border-color:#ffb8d2;transform:translateY(-2px)}
+.panel{display:none;text-align:left;background:#08162bee;border:1px solid #7189b8;border-radius:20px;padding:25px;margin:18px auto;max-width:620px;line-height:1.8;font-size:17px}.panel.active{display:block}.panel h2{text-align:center;color:#ffb8d2;font-weight:normal;font-size:28px}.inside{display:block;margin:0 auto 18px;padding:10px 24px;border-radius:99px;background:#243d69}.poem{text-align:center;font-style:italic;line-height:1.9}.concert{height:150px;border-radius:14px;background:radial-gradient(circle at 50% 30%,#ffd98b,transparent 12%),linear-gradient(120deg,#172a57,#5b2858,#101b39);display:grid;place-items:center;font:32px Georgia;color:#fff;margin:18px auto;max-width:340px}footer{color:#aebfe0;font:13px Arial;letter-spacing:2px;margin-top:40px}@media(max-width:440px){.buttons{grid-template-columns:1fr}.panel{padding:20px;font-size:16px}}
+</style></head><body><main>
+<div class="eyebrow">A LITTLE SOMETHING FOR YOU</div><h1>For Alvan <span style="color:#ffb8d2">♡</span></h1>
+<div class="sub">A tiny corner of the universe, made just for you.</div><div class="stars">✦　✧　✦</div>
+<div class="buttons"><button onclick="openPanel('about')">About You</button><button onclick="openPanel('music')">Our Soundtrack</button><button onclick="openPanel('gorgeous')">Gorgeous</button><button onclick="openPanel('baby')">My Baby</button></div>
+<section id="about" class="panel"><button class="inside" onclick="toggle(this)">🥹</button><div><h2>About You</h2><p>Soooo, hiiiii! Lkkkk, lkkkk, I'm pretty 😂😂. Anyways, about youuu...
+
+Sooo, likeee, you're superrr nice and romantic once someone gets to know you well. You're talkative, which is soooo nice, and goofyyyy! Like, awww, I mean, my baby is sooo goofy.
+
+And likeee, you're smart, you're important, and yessss, you're like a magic little unicorn. Sometimes you pick fights with me for absolutely no reason, but regardless, I love youuu. ❤️</p></div></section>
+<section id="music" class="panel"><button class="inside" onclick="toggle(this)">💃💃</button><div><h2>Our Soundtrack</h2><div class="concert">♫　DRAKE　♫</div><p>GOSHHHH! You and I love Drake like OMDSSSSS! Awww, like, we're literally Drake-loving couple fans, and that's the cutest thing everrr, babe.
+
+I mean, imagine having someone who loves the same music as youuu. That's literally our little thinggg!</p></div></section>
+<section id="gorgeous" class="panel"><button class="inside" onclick="toggle(this)">🌼</button><div><h2>Gorgeous</h2><p>BABYYYY, YOU'RE SO BEAUTIFUL!
+
+Like, if you could see yourself through my eyes, you'd understand just how gorgeous you are. And let's not forget about that voice of yours!
+
+Like, it's SUPER EXTRA CUTE, you know? ARGHHH! I literally call you just to hear you talk because, I mean, OMDSSSS, my baby's voice is SOOO NICE.
+
+You really don't understand how much I love listening to you yap. 😭❤️</p></div></section>
+<section id="baby" class="panel"><button class="inside" onclick="toggle(this)">swerrie</button><div><h2>My Sweetest Alvan</h2><div class="poem">
+If I could gather every little star,<br>I'd give them to you, wherever you are.<br>For even the moon could never compete<br>With the little joy you bring to me.<br><br>
+I love your laughter, your voice, your ways,<br>The little conversations that brighten my days.<br>Your silly jokes and the things you do,<br>Make ordinary moments feel brand new.<br><br>
+And even when we disagree,<br>You're still someone so special to me.<br>Through every laugh and every little fight,<br>You remain a lovely part of my life.<br><br>
+So here's a little reminder, my dear,<br>That someone is happy to have you here.<br>And if you ever wonder what you mean to me,<br>You're more than words could ever explain. ❤️</div></div></section>
+<footer>MADE WITH A LITTLE EXTRA LOVE ✦</footer></main>
+<script>
+function openPanel(id){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));let p=document.getElementById(id);p.classList.add('active');p.scrollIntoView({behavior:'smooth',block:'center'});}
+function toggle(btn){let content=btn.nextElementSibling;content.hidden=!content.hidden;}
+</script></body></html>
